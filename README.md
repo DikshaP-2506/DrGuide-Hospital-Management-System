@@ -11,6 +11,10 @@ It enables:
 - AI-based mental wellness and media verification
 - Teleconsultation & remote patient monitoring
 
+## Screenshots
+![WhatsApp Image 2026-03-05 at 00 12 25](https://github.com/user-attachments/assets/797066cd-aa03-4587-a89a-e70e03caf8b1)
+![WhatsApp Image 2026-03-05 at 00 12 25 (1)](https://github.com/user-attachments/assets/38ce2c65-38d9-4d71-b1a1-1b9848f9955f)
+
 ## ✨ Key Features
 **Doctor**
 - Unified health records (physical + mental)
