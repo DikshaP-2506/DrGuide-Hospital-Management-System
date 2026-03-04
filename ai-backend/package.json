@@ -1,0 +1,27 @@
+{
+  "name": "ai-backend",
+  "version": "1.0.0",
+  "description": "AI Mental Health Chatbot with LangChain + Groq",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "langchain",
+    "groq",
+    "chatbot",
+    "mental-health"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@langchain/groq": "^0.0.14",
+    "axios": "^1.6.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "groq-sdk": "^0.37.0",
+    "langchain": "^0.1.30"
+  }
+}
